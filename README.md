@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0162-find-peak-element](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/Pranali553/DSA-Java/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Pranali553/DSA-Java/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0204-count-primes) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Pranali553/DSA-Java/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Pranali553/DSA-Java/tree/master/0283-move-zeroes) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0048-rotate-image](https://github.com/Pranali553/DSA-Java/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Pranali553/DSA-Java/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Pranali553/DSA-Java/tree/master/0189-rotate-array) |
+| [0204-count-primes](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Pranali553/DSA-Java/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0507-perfect-number) |
 | [1140-stone-game-ii](https://github.com/Pranali553/DSA-Java/tree/master/1140-stone-game-ii) |
@@ -296,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Enumeration
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0204-count-primes) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Pranali553/DSA-Java/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Linked List
@@ -351,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0204-count-primes) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Pranali553/DSA-Java/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Minimax
 |  |
@@ -419,4 +423,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/2333-minimum-sum-of-squared-difference) |
+## Primality Test
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
