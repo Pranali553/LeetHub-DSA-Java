@@ -253,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0162-find-peak-element](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0162-find-peak-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/Pranali553/DSA-Java/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Pranali553/DSA-Java/tree/master/0349-intersection-of-two-arrays) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0540-single-element-in-a-sorted-array) |
 | [0875-koko-eating-bananas](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0875-koko-eating-bananas) |
@@ -435,4 +436,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0204-count-primes) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Pranali553/LeetHub-DSA-Java/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
